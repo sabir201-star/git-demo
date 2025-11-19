@@ -8,11 +8,13 @@ def subtract(a, b):
     return a - b
 
 def main():
-    """Simple demo for Release 1.0."""
+    """Simple demo for Release 1.0 - Sprint 01."""
     x = 2
     y = 3
+    print("=== Sprint 01 Demo ===")
     print("Add:", add(x, y))
     print("Subtract:", subtract(x, y))
+
 
 
 if __name__ == "__main__":
