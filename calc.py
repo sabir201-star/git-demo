@@ -14,6 +14,7 @@ def main():
     print("=== Sprint 01 Demo ===")
     print("Add:", add(x, y))
     print("Subtract:", subtract(x, y))
+    print("Task: change-message complete")
 
 
 
